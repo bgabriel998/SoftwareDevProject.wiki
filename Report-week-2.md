@@ -18,4 +18,9 @@ My plan for this week was to connect the UI we had with the functions created la
 What I can take with me from this week is probably that it is easier to solve problems directly instead of postponing to solve them later.
 
 ## Srinivasan Ravi
+
+My plan for this week was to complete the work I did last week with documentation and tests and then to work on the 3dMap around the user. I wrote all of the documentation and reformatted the code to lower the cognitive complexity of the GPSTracker. I then got stuck in the process of testing the GPStracker class. I was not able to find any way to test the location of the user, despite multiple attempts.
+
+Due to this reason, I was not able to start working on the 3dMap.
+
 ## Group
