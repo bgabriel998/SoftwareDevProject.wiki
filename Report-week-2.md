@@ -1,11 +1,8 @@
 # Week 2
 
 ## Gangloff Maximilian
+
 ## Gabriel Bastien
-Fixed the issue in build.gradle file to make the cirrus CI working. Reimplemented camera-preview with documentation and tried to make the tests working for the cirrus CI.
-
-I have not been able to work on my tasks this week because of the problems with Cirrus CI and the tests took way longer than expected. The tasks from this week will be moved to the tasks for next week.
-
 ### Improve POI API handler
 Total change on class structure structure. The class now extends the AsyncTask and runs in background.
 The provider used also changed. Now only the POI that match the requirement `natural = peak` are returned by the API. The filtering method has been removed.
