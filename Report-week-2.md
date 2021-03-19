@@ -1,6 +1,9 @@
 # Week 2
 
 ## Gangloff Maximilian
+Fixed the issue in build.gradle file to make the cirrus CI working. Reimplemented camera-preview with documentation and tried to make the tests working for the cirrus CI.
+
+I have not been able to work on my tasks this week because of the problems with Cirrus CI and the tests took way longer than expected. The tasks from this week will be moved to the tasks for next week.
 
 ## Gabriel Bastien
 ### Improve POI API handler
