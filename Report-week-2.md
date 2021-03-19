@@ -27,7 +27,7 @@ Next time, I will try to improve my code coverage.
 My plan for this week was to connect the UI we had with the functions created last week. However since our CI did not work last week there where quite a lot of issues to fix it this week. Therefore my week consisted of trying to fix the CI, and then refactor a bunch of tests I did last week to get 100% code coverage. 
 What I can take with me from this week is probably that it is easier to solve problems directly instead of postponing to solve them later.
 
-## Srinivasan Ravi
+## Srinivasan Ravi (Scrum master)
 
 My plan for this week was to complete the work I did last week with documentation and tests and then to work on the 3dMap around the user. I wrote all of the documentation and reformatted the code to lower the cognitive complexity of the GPSTracker. I then got stuck in the process of testing the GPStracker class. I was not able to find any way to test the location of the user, despite multiple attempts.
 
