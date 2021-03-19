@@ -1,7 +1,7 @@
 # Week 3
 
 ## Gangloff Maximilian
-## Gabriel Bastien
+## Gabriel Bastien (Scrum master)
 ## Monea Giovanni
 ## Olsson Alexander
 ## Srinivasan Ravi
