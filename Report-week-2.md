@@ -31,3 +31,8 @@ My plan for this week was to complete the work I did last week with documentatio
 Due to this reason, I was not able to start working on the 3dMap.
 
 ## Group
+At the end of last week we were able to setup Cirrus CI correctly.
+
+The demo has not changed for this week. The main focus was to reformat the work of last week and write the tests and the documentation. Tests regarding APIs have proved to be very hard to write. 
+
+We have decided to postpone what we considering doing this week to the upcoming week to focus on getting the coverage up.
