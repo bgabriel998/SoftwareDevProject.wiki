@@ -12,6 +12,13 @@ Done a lot of testing on that.
 Nothing implemented yet. Just thought about how the points are going to be given to the users
 
 ## Monea Giovanni
+
+I implemented the Firebase Realtime Database and a Database class, used as an interface for our interactions with the database.
+
+It took just a little more than expected to complete my task. The Database class still needs to be extended but already has some practical methods. I added some tests for the code I wrote last week and I also made some for the new class I created.
+
+Next time, I will try to improve my code coverage.
+ 
 ## Olsson Alexander
 
 My plan for this week was to connect the UI we had with the functions created last week. However since our CI did not work last week there where quite a lot of issues to fix it this week. Therefore my week consisted of trying to fix the CI, and then refactor a bunch of tests I did last week to get 100% code coverage. 
