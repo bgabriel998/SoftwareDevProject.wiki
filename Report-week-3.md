@@ -3,6 +3,11 @@
 ## Gangloff Maximilian
 ## Gabriel Bastien (Scrum master)
 ## Monea Giovanni
+I implemented the "username choice" feature. It took a bit more time than expected, as I had to connect it with the UI and I spent a lot of time writing the tests.
+
+In particular, I struggled a lot trying to use Mockito (and, precisely, Power Mockito for static classes used for Auth) but, as I had a lot of errors due to the gradle settings, I eventually figured out a way to test the username choice without it and I'm very happy with the resulting raise of the code coverage. 
+
+Next week I will try to test the sign-in with Mockito, as I could not do it during this week.
 ## Olsson Alexander
 This week my goal was to connect the google sign in part to the UI and also create so that our ranking items are created dynamically based on a list, instead of being hard-coded. 
 
