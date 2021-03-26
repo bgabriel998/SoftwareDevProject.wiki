@@ -26,4 +26,9 @@ The week went well I was able to complete the goals I set out. It took a bit mor
 For next time I will not underestimate the time it takes to write the tests. It takes about 50% of the time to implement something.
 
 ## Srinivasan Ravi
+
 ## Group
+
+This week we have been implementing a lot of new features and tests. The developpement of the user interface as well as back end funcionnalities goes forward pretty quickly since we managed to sovled all problems regarding the repo last week. 
+We've reached a decent code coverage this week (80%) which is really good considering all hard-to-test functionnalities that our app uses. 
+As suggested we managed to get rid of the tests that produced random results.  
