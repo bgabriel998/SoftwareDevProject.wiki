@@ -27,6 +27,14 @@ For next time I will not underestimate the time it takes to write the tests. It 
 
 ## Srinivasan Ravi
 
+I was finally able to test the gps correctly using espresso. 
+
+After that I started working on the 3d map. I am using an API called opentopography that will return a black and white .gtiff image representing a height map. I am passing a bounding box with a fixed size surround in the user to the API. The code saves an instance of the last computed bounding box.
+
+When the 3d map is requested, the code checks if the newly computed bounding box center is more than a fixed distance to the old bounding box center. If it has, it will request a new 3d map to the api, if not it will continuing using the last one. 
+
+I am having problems downloading the image. I am building and logging a url that if used on my browser works fine, but takes approximately 5 seconds to return the image. I think this is causing some problems that disconnect the app from the server, returning a null image.
+
 ## Group
 
 This week we have been implementing a lot of new features and tests. The developpement of the user interface as well as back end funcionnalities goes forward pretty quickly since we managed to sovled all problems regarding the repo last week. 
