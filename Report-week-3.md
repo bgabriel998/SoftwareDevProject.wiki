@@ -1,6 +1,9 @@
 # Week 3
 
 ## Gangloff Maximilian
+Fixed problems of testing the camera-preview on cirrus by editing the .cirrus.yml file and then adapting the cirrus emulator tests. Then I went on to refactor the camera-preview and implemented the compass-view. I completed one of my two tasks this week, which was the implementation of the compass. However, it still needs some reworking for fluidity, adaption for different phone orientation and better adaptation for different screen sizes.
+
+I still struggle with time management as the testing and reviewing take a lot more time than I expected. This is something that will be improved quickly.
 ## Gabriel Bastien (Scrum master)
 ## Monea Giovanni
 I implemented the "username choice" feature. It took a bit more time than expected, as I had to connect it with the UI and I spent a lot of time writing the tests.
