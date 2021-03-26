@@ -4,7 +4,14 @@
 Fixed problems of testing the camera-preview on cirrus by editing the .cirrus.yml file and then adapting the cirrus emulator tests. Then I went on to refactor the camera-preview and implemented the compass-view. I completed one of my two tasks this week, which was the implementation of the compass. However, it still needs some reworking for fluidity, adaption for different phone orientation and better adaptation for different screen sizes.
 
 I still struggle with time management as the testing and reviewing take a lot more time than I expected. This is something that will be improved quickly.
+
 ## Gabriel Bastien (Scrum master)
+I implemented the scoring system for the discovered peaks. Each user acquire a certain amount of points when he discovers peaks (computed using peak height). A local database containing the highest peaks of each country has been added. Everytime a peak is discover by the user, the country in which the peak is located is deduced. By comparing the name of the peak with the highest peak of the country, one can deduce if the user found the highest point in the country. An extra bonus point is given for that. A bonus is also given if the user discovers for the first time a peak higher than 1000,2000,3000,4000,5000,6000,7000,8000m, this feature is not finished because it requires the implementation of the database. 
+
+I had no time to implement anything for the second task I was assigned for (user database) but I already read some documentation about it. I will implement this database next week and also save which country highest peak the user has discovered. 
+  
+
+
 ## Monea Giovanni
 I implemented the "username choice" feature. It took a bit more time than expected, as I had to connect it with the UI and I spent a lot of time writing the tests.
 
