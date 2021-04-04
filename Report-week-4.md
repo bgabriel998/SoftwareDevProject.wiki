@@ -28,7 +28,7 @@ In the next sprint, I will compute the line of sight of the user. I will also co
 
 ## Group
 
-This week we implemented some new features and improved some of the old ones.
+This week we implemented some new features but also improved some of the old ones.
 
 We struggled a bit with Cirrus as some tests do fail from time to time, but now the situation should be improved. However, in the next weeks, we should pay more attention to make stable and solid tests.
 
