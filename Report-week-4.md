@@ -12,4 +12,9 @@ Implemented dynamic loading of collected items and implemented so they sen on in
 Implemented a new activity called Gallery and added button from main menu. This implementation was very straight forward. I hadn't done that in the first week since there was some miscommunication regarding if we were going to have a Gallery or not. However the whole team has had some issues regarding tests in the end of the week which also made this implementation late. Therefore the actual time was off by 1H (3H total), when the actual implementation/tests only took about 1H. I am not sure if there is a lesson to be learned regarding that issue. 
 
 ## Srinivasan Ravi
+
+I implemented the ElevationMap class. The class handles the downloading and creation of a map representing the elevation of the terrain surrounding the user. I initially thought of developing this solution by downloading a .GeoTiff image and parsing it to obtain information about the terrain elevation (this seems to be the most common image format used for this kind of application). After many attempts with different libraries (Glide, Picasso, DownloadManager etc) I found that the best solution was to download the data as .AIIGrid and to transform it into a matrix of int[][] (the int represents the elevation in meters of the terrain).
+
+In the next sprint, I will compute the line of sight of the user. I will also consider making the downloading asynchronous as at the moment it is very slow.
+
 ## Group
