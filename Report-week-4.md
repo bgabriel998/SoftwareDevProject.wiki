@@ -18,3 +18,7 @@ I implemented the ElevationMap class. The class handles the downloading and crea
 In the next sprint, I will compute the line of sight of the user. I will also consider making the downloading asynchronous as at the moment it is very slow.
 
 ## Group
+
+This week we implemented some new features and improved some of the old ones.
+We struggled a bit with Cirrus as some tests do fail from time to time, but now the situation should be improved.
+Moreover, we finally got rid of the .idea folder and fixed the .gitignore file so that .idea folder will be ignored from now on.
