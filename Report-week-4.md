@@ -1,6 +1,14 @@
 # Week 4
 
 ## Gangloff Maximilian
+This week, I completed one of my two tasks.
+
+I updated the compass to get more stability. We are now using the TYPE_ROTATION_VECTOR to get the heading for the compass. The TYPE_ROTATION_VECTOR combines different sensors to get the best values, this increasing a lot the stability and also resolving the gimbal lock that we had when the phone was in portrait mode. Also, the compass UI was updated to better adapt to different screen sizes. To read the documentation about the different sensors and to try then out on Android took me way longer then expected. 
+
+For the second task that I did not managed to finish, which was to display the mountain data, I calculated the field of view of the camera so that the compass displays the direction that the user can see and displayed a marker on the camera preview which will later represent a mountain. 
+
+My time estimates for the tasks are still quite off. This is something that I will need to improve.
+
 ## Gabriel Bastien
 Implemented the methods to store/retrieve/synchronize the user score to/from/with the database. The same type of methods has been implemented to get and set the country highest peaks that the user has discovered. The writing to the database is made through a cache to speedup the computing time the next time a peak is discovered. I also wrote the testing suite for those database methods. 
 I added a new activity and set it as startup activity. The purpose of this activity is to pre-load all the usefull information (user stats/info and in the fututre to pre-load POIs arround user) before the user can see the main menu. 
