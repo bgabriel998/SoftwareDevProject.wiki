@@ -11,4 +11,11 @@ I spent more time this week on the project which allowed me to finish both of my
 ## Monea Giovanni
 ## Olsson Alexander (Scrum master)
 ## Srinivasan Ravi
+
+For this sprint, I implemented a LineOfSight class that allows the app to know which peaks are in line of sight (there is nothing blocking the sight) from the user's location. The class contains two public methods: the first one takes as an input a list of POIs and filters out the ones that are not visible from the user's location, the second one takes as an input a list of POIs and returns a map with the POIs labeled with a boolean value, indicating if the POI is visible from the user's location. 
+
+To do this I'm plotting a line on the elevation map grid using Bresenham's algorithm and checking if the line that connects the user's location to the POI goes below the elevation of the line drawn by Bresenham's algorithm. If it does, it means that something is blocking the sight of that POI. To take advantage of parallelism the filtering/labeling and checking if the point goes below the above-mentioned line are done using parallel streams.
+
+This sprint went very smoothly. I was able to complete my task in approximately 8 hours and I had no big troubles with the testing. I will try to work some more after my midterm to think about how and if to implement the async download of the elevation map.
+
 ## Group
