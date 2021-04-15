@@ -24,3 +24,7 @@ This sprint went very smoothly. I was able to complete my task in approximately 
 
 ## Group
 This week was special since it was the Easter break. However the team did great! Everybody worked over the holiday and were done with their tasks before the actual week started. 
+
+We still have issues with Cirrus that test are failing here and there. But we think we know why. That when tests run at the same time the database gets some wrong results. 
+
+Our code coverage is still great, which is nice. 
