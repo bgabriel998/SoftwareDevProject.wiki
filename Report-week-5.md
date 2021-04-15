@@ -9,6 +9,14 @@ I spent more time this week on the project which allowed me to finish both of my
 
 ## Gabriel Bastien
 ## Monea Giovanni
+This week I implemented the "friends" system for our app. For now, I added the "add friend" feature that connects to the database, creates a list of friends on the app and keeps it synchronized with the DB. We chose to implement an "Instagram-like" friends system, meaning you can add a friend but the other person still doesn't have you as a friend unless you are added as well.
+
+This friends system can still be improved by implementing a new activity to show the user's friends and their stats as well, but I already paved the way for this task by adding the friends' list on the Account class.
+
+In addition, this week we did not have problems with the DB-involving tests, meaning that all the problems from the previous week are finally solved. 
+
+I spent, as usual, more time than I expected but it was fine as last week we had the Easter break. Over the next weeks, I will try to split my tasks into smaller ones if possible so I can try to make more accurate estimations.
+
 ## Olsson Alexander (Scrum master)
 This week I implemented a gallery.As I expected there were a bunch of tutorials regarding on how to do it which made it pretty straight forward. However I had some issues with the tests. More precisely there were issues with the bottom of the gallery, the toolbar creates problems which took some time to finish. 
 For the first time I actually estimated the work time correctly. I did that by basically expecting that implementing the test and actual feature takes the same amount of time and not forgetting the time to rework after reviews. 
