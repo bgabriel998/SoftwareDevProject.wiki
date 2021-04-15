@@ -10,6 +10,10 @@ I spent more time this week on the project which allowed me to finish both of my
 ## Gabriel Bastien
 ## Monea Giovanni
 ## Olsson Alexander (Scrum master)
+This week I implemented a gallery.As I expected there were a bunch of tutorials regarding on how to do it which made it pretty straight forward. However I had some issues with the tests. More precisely there were issues with the bottom of the gallery, the toolbar creates problems which took some time to finish. 
+For the first time I actually estimated the work time correctly. I did that by basically expecting that implementing the test and actual feature takes the same amount of time and not forgetting the time to rework after reviews. 
+This week I also were the Scrum Master. It was fun, but I am not super satisfied with the work I did. I feel like I didn't have full control of the situation. I forgot to remind about meetings and so on. For next time I will spend some time in the beginning of the week to sit down and schedule all that needs to be done as a Scrum master.  
+
 ## Srinivasan Ravi
 
 For this sprint, I implemented a LineOfSight class that allows the app to know which peaks are in line of sight (there is nothing blocking the sight) from the user's location. The class contains two public methods: the first one takes as an input a list of POIs and filters out the ones that are not visible from the user's location, the second one takes as an input a list of POIs and returns a map with the POIs labeled with a boolean value, indicating if the POI is visible from the user's location. 
@@ -19,3 +23,4 @@ To do this I'm plotting a line on the elevation map grid using Bresenham's algor
 This sprint went very smoothly. I was able to complete my task in approximately 8 hours and I had no big troubles with the testing. I will try to work some more after my midterm to think about how and if to implement the async download of the elevation map.
 
 ## Group
+This week was special since it was the Easter break. However the team did great! Everybody worked over the holiday and were done with their tasks before the actual week started. 
