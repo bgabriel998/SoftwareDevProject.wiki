@@ -8,6 +8,11 @@ After that, I implemented the functionality to display the mountains represented
 I spent more time this week on the project which allowed me to finish both of my tasks. I will need to separate the tasks in the future into multiple smaller tasks or increase their expected time.
 
 ## Gabriel Bastien
+Added a single synchronize callback method to synchronize the data between the database and the app. I added a new section in the user profile in the database to save all peaks that have been discovered by the user so far. I added getter and setter and also a local hashtable (hashset) to save this data locally in the app as well. This is used to avoid to many read to the database. 
+I also added an init activity to initialize all needed datastructure at app startup (load profile, pre-load surroundings Peaks POI etc...). This activity calls the database synchronize method on startup.
+
+I also added tests for the above listed features/changes   
+
 ## Monea Giovanni
 This week I implemented the "friends" system for our app. For now, I added the "add friend" feature that connects to the database, creates a list of friends on the app and keeps it synchronized with the DB. We chose to implement an "Instagram-like" friends system, meaning you can add a friend but the other person still doesn't have you as a friend unless you are added as well.
 
