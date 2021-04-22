@@ -34,6 +34,10 @@ What I learned this week is that it is better to try and split your work into se
 
 ## Srinivasan Ravi
 
+I started this week working on the caching part of the app thinking that using android http cache system would work. It turned out that the API that we are using for the elevation map doesn't provide headers for caching. As we are changing a lot of things in the classes that require caching, I decided to alt these tasks and work on the downloading of offline content.
 
+I implemented an activity that allows the user to enable offline mode by selecting a location on the map around which an elevation map and POIpoints would be downloaded and saved. The part to allows the user to select the point on the map took me a long time (8-9hours) as I had to learn about the Osmdroid API for displaying the map. The tests for that part are ready and working.
+
+Then I proceeded with the downloading and saving part. As the classes that provide the data to save were modified during this week I had trouble implementing this part. I am thinking of splitting this task in subtasks as it is proving to be more difficult than I expected.
 
 ## Group
