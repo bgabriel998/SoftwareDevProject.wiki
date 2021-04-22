@@ -1,8 +1,6 @@
 # Week 6
 
 
-# Week 5
-
 ## Gangloff Maximilian (Scrum master)
 
 
