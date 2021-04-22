@@ -3,7 +3,7 @@
 
 # Week 5
 
-## Gangloff Maximilian
+## Gangloff Maximilian (Scrum master)
 
 
 ## Gabriel Bastien
