@@ -12,7 +12,7 @@
 ## Monea Giovanni
 
 
-## Olsson Alexander (Scrum master)
+## Olsson Alexander 
 
 
 ## Srinivasan Ravi
