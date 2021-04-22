@@ -23,7 +23,7 @@ In addition, from the friend activity, you can also delete a friend.
 The activities were quite easy to implement as the already implemented rankings and collected mountains work in a similar way. 
 
 The tasks took just a bit more than expected, meaning I'm finally getting better at estimations.
-I did not encounter any relevant problems.
+I did not encounter any relevant problem.
 
 In the next weeks, I will keep splitting my tasks into smaller ones because, from what I have experienced this week, it is much better to manage time this way.
 
