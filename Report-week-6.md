@@ -17,7 +17,9 @@ Next week i will work on settings activity
 
 
 ## Olsson Alexander 
-
+This week I first connected the file path system (where photos taken with the app i saved) with the gallery. After that I did a bug fix regarding when textViews had too much text. My initial estimate was that the gallery connection would take the whole week (8 hrs) because of being able to implement tests when using the file system. However it was a lot easier then expected, so I finished the task too fast and needed to find a new task. 
+We decided as a team to create a new column/card on the ScrumBoard that is called Bugs/fixes. Which contains problems that has appeared. So I could easily take a task from that list. 
+What I learned this week is that it is better to try and split your work into several smaller tasks. That way it becomes easier to estimate and you won't get in trouble if it goes to fast or too slow.   
 
 ## Srinivasan Ravi
 
