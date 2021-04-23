@@ -2,7 +2,15 @@
 
 
 ## Gangloff Maximilian (Scrum master)
+This week, I reorganized the UI of the application and continued working on the camera activity. 
 
+Before working on the camera, I moved the content of the buttons to the real UI and then deleted the buttons. We now have the real UI combined with its features.
+
+For my second task to differentiate between the mountains in the line of sight and the ones that are not, I used the existing LineOfSight and ElevationMap class to be able to differentiate between the mountains that are in the line of sight and the ones that are not in my line of sight. My estimates were completely off for this task. However, this was because the download of the elevation map was not yet downloaded in the background so I decided to also implement this not knowing that Ravi had a task assigned to himself for this. 
+
+For my last task, the estimates were too high and the implementation was much faster than I thought. I added the names and the height of the mountains in a text above the mountain markers.
+
+I was able to complete all my tasks but invested more time than the 8 hours. Next time, I will double-check the scrum board before implementing something that is not completely in my task to not do the task of someone else. Besides that, the time estimates were much better this week. This is probably also due to the fact that I divided my tasks in multiple short tasks instead of having one big task.
 
 ## Gabriel Bastien
 This week I added the map to the empty map activity. For this used the osmdroid library. I added a marker for the user location and makers for all discovered peaks that the user has discovered. Two kinds of markers have been added, a black marker for all the peaks and a gold marker if the discovered peak is the highest mountain in the country. At activity startup, a bounding box enclosing all markers is created and zoom is made on that bounding box. 
@@ -41,3 +49,8 @@ I implemented an activity that allows the user to enable offline mode by selecti
 Then I proceeded with the downloading and saving part. As the classes that provide the data to save were modified during this week I had trouble implementing this part. I am thinking of splitting this task in subtasks as it is proving to be more difficult than I expected.
 
 ## Group
+Our group this week was really efficient. Every member completed his tasks that were planned. That's a first!
+
+We're also all getting better with the time estimates. We are at a point of the project where we have implemented a lot of features and probably will begin soon to update the existing features instead of adding new ones.
+
+The code coverage is at 90% which was our initial goal. We will try our best to keep this value above 90%
