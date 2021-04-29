@@ -12,7 +12,17 @@ This week I underestimated a bit the time took for the settings activity (becaus
 
 
 ## Monea Giovanni
+This week I did not implement new features, as I had to improve tests using Firebase and Database connection.
 
+In particular, I solved the problem that when multiple tests were running at the same time it could have happened that they had conflicted, as they used the same DB references and the same FB account. I solved this by enabling the anonymous FB users and by randomizing the IDs used on the DB in the tests.
+
+Moreover, anonymous FB users made it possible to tests a few more methods of `ProfileActivity` that needed a logged FB account.
+
+In addition, I moved the "Add friend" feature to a new Activity as, logically speaking, it was a separate Activity. This way `ProfileActivity` is also smaller and more compact. I also changed the logic to start an activity for results, as the old methods were deprecated.
+
+I completed my tasks in the time I expected to, confirming I'm getting better at estimations. 
+
+Next weeks I will try to improve the way I comment and document my code, as I think I'm not putting enough effort into it and I could do better.
 
 ## Olsson Alexander 
 This week I worked on two tasks. Scaling fullscreen image to fit the fullscreen, and then later to be able to zoom the fullscreen. I was also supposed to solve a bug regarding that the Gallery is a bit jacked when scrolling, but there was not enough time. 
