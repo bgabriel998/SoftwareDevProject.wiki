@@ -14,4 +14,10 @@
 
 [Week 6 report](https://github.com/bgabriel998/SoftwareDevProject/wiki/Report-week-6)
 
+[Week 7 report](https://github.com/bgabriel998/SoftwareDevProject/wiki/Report-week-7)
+
+[Week 8 report](https://github.com/bgabriel998/SoftwareDevProject/wiki/Report-week-8)
+
+[Week 9 report](https://github.com/bgabriel998/SoftwareDevProject/wiki/Report-week-9)
+
 [...]()
