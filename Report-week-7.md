@@ -2,7 +2,13 @@
 
 
 ## Gangloff Maximilian 
+This week, I started fixing a bug on the camera-preview where markers would disappear depending on the heading of the user. To fix this bug took me less time than expected so I decided to look at another bug where the compass had some problems when the user was heading around 180°. This big took some more time to fix. It was due to the filtering of the compass data. The problem was that the sensors were returning values between -pi and pi. But when applying a low-pass filter, averaging values of -pi and pi would result in a heading of 0° which is completely false. To solve this, the low pass filter needed to be updated expressing the radians in their respective sine and cosine.
 
+After that, I filtered the mountain markers s.t. if there are too many that are close to each other, only the highest every +-3° is displayed. If a mountain is in the line of sight, then it is prioritised to one that is not in the line of sight.
+
+The time estimates were pretty close to the actual time this week. I couldn't do one task with the settings as I was waiting for a PR with the settings from Bastien. That was however no problem as I used the time to fix another bug.
+
+Next week, I will work on the settings regarding the camera.
 
 ## Gabriel Bastien
 This week I worked on two tasks. The first one was the improvement of the Map activity and the OSMMap class I implemented last week. I added two buttons, one to zoom on the user location and one to toggle the map provider from default to satellite. The button have specially been designed to be transparent and round so that they don't disturb the user experience. 
