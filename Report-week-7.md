@@ -43,3 +43,8 @@ The first thing I did this week was to change the UserPoint class to a singleton
 Then I started working again on the task I assigned myself last week, as I did not complete it last week. I implemented the SettingsMapActivity that allows the user to save the POIPoints around a selected location, as well as an elevation map. At first, things didn't go smooth as I had to handle two `AsynTask` and it was important to know when both of them were completed. I started by doing this using `wait`, `notify`, and `synchronized` blocks, but for some reason, this was blocking the call to the `onResponseReceived` method of the `AsyncTask`. I then switched to using nested calls for the AsyncTasks and now it's working. Testing didn't cause problems. Again, I am now thinking harder in order to split every task in smaller tasks.
 
 ## Group
+
+The group this week worked smoothly. There was a lot of communication on our Discord so it was easy to coordinate with the work that the teams member were doing. There were a lot of small pull requests to fix bugs and to change small parts of the code, and everyone did have a chance to review pull requests.
+
+The code coverage has also remained almost unchanged (it diminished by 0.5%). Everybody did the PRs regarding the tasks, although they might not be merged before the meeting as there are still some problems, everyone worked as planned!
+
