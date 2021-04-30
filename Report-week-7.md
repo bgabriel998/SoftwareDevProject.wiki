@@ -38,5 +38,8 @@ It is hard to say what I will change until next time. I've said several times th
 
 ## Srinivasan Ravi (Scrum Master)
 
+The first thing I did this week was to change the UserPoint class to a singleton class, so that every part of the program has a reference to the same UserPoint.
+
+Then I started working again on the task I assigned myself last week, as I did not complete it last week. I implemented the SettingsMapActivity that allows the user to save the POIPoints around a selected location, as well as an elevation map. At first, things didn't go smooth as I had to handle two `AsynTask` and it was important to know when both of them were completed. I started by doing this using `wait`, `notify`, and `synchronized` blocks, but for some reason, this was blocking the call to the `onResponseReceived` method of the `AsyncTask`. I then switched to using nested calls for the AsyncTasks and now it's working. Testing didn't cause problems. Again, I am now thinking harder in order to split every task in smaller tasks.
 
 ## Group
