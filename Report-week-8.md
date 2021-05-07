@@ -35,4 +35,6 @@ The POIs will be loaded in the POI list only if the user is at a distance below 
 
 The UserPoint class now is observable, and the ComputePOIPoins observes the userPoint, meaning that when a change of location (there is a fixed threshold for minimum distance) is detected, the new POIs will be calculated.
 
+Before starting to work on this I had to change the way the file was saved, as the JSONObject I was using before caused some problems. By creating a container and using Google gson library the issue was fixed, and testing went well.
+
 ## Group
