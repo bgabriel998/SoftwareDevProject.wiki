@@ -9,6 +9,9 @@ Some of the feedback by the TAs were also addressed like the utility methods for
 The time estimates were quite good this week. One problem that I had is that I had to change a class. In the future, I should think more about how classes will be used later to try to make them as usable as possible right from the start instead of having to change them multiple times.
 
 ## Gabriel Bastien (Scrum Master)
+I worked on caching the POIs this week. I implemented a class and methods that are called when the application needs the list of POI. If a caching file is available and if the user location corresponds to the bounding box cached in the file, the content of the file will be chosen and no new download will be performed. In the other case, the app would request the list of POI to the POI provider as usual. The file is saved under the cache folder of the applucation under JSON format. 
+I implemented some tests for that a spent quite a lot of time testing because of failures that happened only when the whole test-suite was checked (and not when only the caching tests were performed). I finished my tasks on time this week.
+Next week I will probably improve the caching to save even more data and implement some of the settings that are not bound the the application backend.
 
 
 ## Monea Giovanni
@@ -38,3 +41,6 @@ The UserPoint class now is observable, and the ComputePOIPoins observes the user
 Before starting to work on this I had to change the way the file was saved, as the JSONObject I was using before caused some problems. By creating a container and using Google gson library the issue was fixed, and testing went well.
 
 ## Group
+This week we focused on implementing some backend functionnalities, like the downloading of the offline mode content and the caching of the POIs. We also took in consideration the major issue pointed out by the TA : the abstraction of the firebase database. I think we did great on both points, the database is now very well abstracted. 
+We also worked on the design of the application which needed to be changed since all major features are now implemented. We discussed about well-structured prototype to see how the application should look like in the future.
+
