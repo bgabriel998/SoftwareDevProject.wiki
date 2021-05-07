@@ -2,7 +2,11 @@
 
 
 ## Gangloff Maximilian 
+This week, I added settings for the camera preview. This took me a bit more time than expected because I was not familiar with how the shared preferences worked and because I had to change the ComputePOIPoints class to make the settings work as I wanted to. We now can select between all the POIs, only the ones in the line of sight and the ones outside of the line of sight on the camera preview or in the settings.
 
+Some of the feedback by the TAs were also addressed like the utility methods for the Camera Activity, the separation of the interfaces from the class files, a Storage and ImageHandler that handles the saving and retrieving of files, the separation of the HttpClient from the download task and some missing JavaDoc documentation.
+
+The time estimates were quite good this week. One problem that I had is that I had to change a class. In the future, I should think more about how classes will be used later to try to make them as usable as possible right from the start instead of having to change them multiple times.
 
 ## Gabriel Bastien
 
