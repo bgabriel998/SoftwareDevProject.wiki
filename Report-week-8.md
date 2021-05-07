@@ -8,7 +8,7 @@ Some of the feedback by the TAs were also addressed like the utility methods for
 
 The time estimates were quite good this week. One problem that I had is that I had to change a class. In the future, I should think more about how classes will be used later to try to make them as usable as possible right from the start instead of having to change them multiple times.
 
-## Gabriel Bastien
+## Gabriel Bastien (Scrum Master)
 
 
 ## Monea Giovanni
@@ -27,7 +27,7 @@ I estimated that this task would go quick (5H). My estimation was based on that 
 I won't create any more prototypes so I am not sure what I can learn from this.
 Under the report I have attached an pdf of how the prototypes every frame looks like. 
 
-## Srinivasan Ravi (Scrum Master)
+## Srinivasan Ravi 
 
 
 ## Group
