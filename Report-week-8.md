@@ -29,5 +29,10 @@ Under the report I have attached an pdf of how the prototypes every frame looks 
 
 ## Srinivasan Ravi 
 
+This week I implemented the offline mode for the POIs. Through the settings the user is able to download the POIs by indicating a point on the map. The app will then save the offline mode preference and when new POIs are requested (on a location change) it will load the POIs from the file if it detects that the offline mode is active.
+
+The POIs will be loaded in the POI list only if the user is at a distance below a fixed amount of meters from the point that was indicated before the download.
+
+The UserPoint class now is observable, and the ComputePOIPoins observes the userPoint, meaning that when a change of location (there is a fixed threshold for minimum distance) is detected, the new POIs will be calculated.
 
 ## Group
