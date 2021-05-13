@@ -15,6 +15,10 @@ Finally, I started working on the challenge user's story, by implementing a smal
 I did not face any particular problem and I spent only a little more than expected (but I have still finished all my tasks).
 
 ## Olsson Alexander  
+This week I worked on implementing the UI prototype to the Android Studio and XML files. 
+Since I had done previous similar work I though that I would be better at estimating the time. However I have realized that UI-work is hard to estimate. Because if you get stuck on some functionality it will take a long time to find the answer. Most google answers seem outdated. 
+This week that unfortunately happened to me, twice. Therefore I over worked by quite a lot of hours. 
+In the future I will split UI work to smaller tasks and do more mergers,to be able to estimate easier and for every step I don't know how to implement it I will add a few extra hours of estimation just in case.
 
 ## Srinivasan Ravi 
 
