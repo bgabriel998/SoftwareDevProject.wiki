@@ -29,6 +29,7 @@ This week I worked on 4 different small tasks:
 * For the second task, I made the `CameraUIView` observe `ComputePOIPoints` (which now implements the Singleton pattern). This way, the `CameraUIView` receives live updates when the user moves. There was a bit of struggle with the tests but in the end, everything was solved.
 * For the third task I re-structured the GUI for the `SettingsMapActivity`. It took way more time than I expected as I had problems with `OSMDroid` making my activity crash, but I managed to solve it (I am still unsure on what caused the problem).
 * For my fourth and final task I analyzed the code to see if it was possible to use the cache when downloading offline data, my conclusions are in the description of the issue.
+Doing smaller tasks proved to be better because the problems I had were solved more quickly compared to the other sprints.
 
 ## Group
 This week we started implementing the new UI, we improved the offline mode and the settings. We also managed to start the new challenge system.
