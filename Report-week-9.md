@@ -10,8 +10,11 @@ Next week I'll work on tests that have already been written refactor is needed o
 
 ## Monea Giovanni (Scrum master)
 This week I implemented a class to represent other users (i.e. not the one authenticated) so we can use it in the social activity to show profiles of other users.
+
 In addition, I modified the RankingsActivity decoupling the activity logic from the DB retrieval of the actual data to display.
+
 Finally, I started working on the challenge user's story, by implementing a small and simple first type of challenge, that will be modified and extended in future.
+
 I did not face any particular problem and I spent only a little more than expected (but I have still finished all my tasks).
 
 ## Olsson Alexander  
