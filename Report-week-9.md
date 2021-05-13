@@ -8,7 +8,7 @@ This week I worked on the settings and on the caching. For the settings I added 
 It was really hard to get the tests passing (not the new ones but the old ones) after some intense debugging and some rework job on tests I made them pass. 
 Next week I'll work on tests that have already been written refactor is needed on some of them after the late changes. I will also imrpove the challenge functionnality.
 
-## Monea Giovanni
+## Monea Giovanni (Scrum master)
 
 ## Olsson Alexander  
 
