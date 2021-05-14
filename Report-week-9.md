@@ -2,6 +2,10 @@
 
 
 ## Gangloff Maximilian 
+This week, I started to update the UI of the camera preview for our new UI. The picture button and the change displayed pois button were changed. The compass is now removed by default but can be displayed with a button that indicates the heading. A profile button was added to the camera preview from which the user can directly log in to his google mail account. This was made in a transparent activity s.t. on every other activity, this can simply be called like any other activity.
+A bug was addressed where the permissions were requested in the init activity but the main menu activity was directly called which made the permission request to be overdrawn by the activity. This is now resolved. The init activity now checks for the permissions using the Dexter library and requests them if they are not granted before continuing to the next activity.
+Last, the feature to collect discovered peaks was added. If the user now looks at them they are collected and saved to the database when exiting the camera.
+The time estimates for the tasks were pretty good except for the update of the camera UI which took more time than expected because there was still uncertainty about how it should look and work.
 
 ## Gabriel Bastien 
 This week I worked on the settings and on the caching. For the settings I added a binding between some settings and the backend part. The POI discovery range can now be changed. The caching can also be enable and disable. Some other settings will be implemented after the rework of the UI. I had no trouble implementing that and it went quite fast. I added the caching of the topography map, so if the user leaves the app and open it again from inside the same bounding box, the map won't be downloaded again. Instead the map is retrieved from the cache. This is a huge advantage because the map download takes some time to complete. I added tests inside the already created cache test file. 
