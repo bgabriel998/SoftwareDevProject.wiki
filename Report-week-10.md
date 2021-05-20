@@ -6,6 +6,18 @@
 ## Gabriel Bastien 
 
 ## Monea Giovanni
+This week I had two main tasks.
+
+The first was to improve the DB abstractions, as the previous week I came up with a new idea to make the code easier to change whenever our DB provider stops working (even if it should not happen). Basically, I made a bunch of classes that enwrap Firebase API calls. This way we just need to change these classes and not all the classes that make use of the DB. This task took just a little more than expected, as for the wrapper DB classes I tried to follow the same logic of Firebase classes (no need to reinvent the wheel!), with Queries, References, and DataSnapshots. 
+
+The second was to connect the new profile activity made by Alexander to the actual authenticated account. I spent quite more time than I thought as I underestimated the time needed to solve some UI problems (like how to handle the registration phase of our app, how to make the change username UI prettier). 
+
+The last minor task I had was to solve a problem with the rankings tests. Until now, to fully test the functionalities, we used to add and then remove some test users from the DB. This was creating problems as these users had to be the first 20 users in the rankings. In addition, it was not that practical. 
+I found another way of testing the rankings: we just check that the items displayed are in the correct order and that when a user's score/nickname changes, the rankings behave correctly. This should solve a lot of the problems with the rankings tests and is also more natural as a test for this functionality. However, I applied it just to the new social activity as the current RankingsActivity will be gone by the end of next week.
+As I finished this task earlier, I also implemented the connection between the avatars in the social activities and the actual profile images of the users.
+
+This week I've worked a lot more than expected, but I finished all my tasks as we are running out of time. 
+I'm also noticing that I'm quite good at estimating tasks of which I know well the possible problems, whereas I still need to improve my estimations when I'm not sure of the potential hurdles. It may be quite natural to have this problem, but I still feel like it is something that I need to work on, even after this course.
 
 ## Olsson Alexander  (Scrum master)
 This week I focused on implementing more part for the new UI. 
