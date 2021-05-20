@@ -5,9 +5,9 @@
 
 ## Gabriel Bastien 
 
-## Monea Giovanni (Scrum master)
+## Monea Giovanni
 
-## Olsson Alexander  
+## Olsson Alexander  (Scrum master)
 
 ## Srinivasan Ravi 
 
