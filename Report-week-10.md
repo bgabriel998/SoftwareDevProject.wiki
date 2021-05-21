@@ -42,7 +42,11 @@ Me estimations was again a bit off, not good with the same issue twice in a row.
 
 I said the week prior that I would keep in mind with estimating UI too add some extra time, which I did. However obviously it was not enough. I will have to add more extra hours for finding solutions if I do a UI task again.
 
-## Srinivasan Ravi 
+## Srinivasan Ravi
+
+This week I worked on fixing a bug related to the line of sight that filters the POIs that are visible/not visible. I spent almost 8 hours finding the source of the problem, which was related to the Bresenham algorithm. I was able to fix the bug which required some lines of code to be changed but in the meanwhile, I found two other small bugs that cause the POIs not to be filtered correctly. This bugs should be an easy fix as the source of the problem is already tracked.
+
+The hardest part was to find the source of the problem as I had to log a lot of data and try to understand where the problem was occurring. I have been working on a separate branch to do the debugging and then fixing it on another branch in order not to risk to make unwanted changes. 
 
 ## Group
 We are starting to notice that we are running out of time. However as a group we still believe our project is at a good position regarding the time. 
