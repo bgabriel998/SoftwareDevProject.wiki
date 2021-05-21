@@ -3,6 +3,12 @@
 
 ## Gangloff Maximilian 
 
+This week, I focused on polishing the application for the camera preview. I added no new features but did some refactoring and bug fixing. The ComputePOIPoints class was refactored and reorganised because it was not possible to have a clear overview of the class anymore with all the functionalities that were added to this class. 
+
+After that, I had two tasks to fix two bugs. The first one was that the chosen language was not set correctly at the startup of the application and the other one was that the retrieved data to display the peaks seemed to be requested in a loop. For the second problem, however, I was not able to reproduce it. Either the problem was fixed unknowingly in another PR or the problem was caused by the location listener of the device giving wrong data. Since I could not reproduce the problem, I could not fix it. Therefore, I addressed other bugs for the time that I had left. I managed to fix two other bugs in the estimated 3 hours that I had given myself to fix the bug with the multiple requesting of the data.
+
+The two new bugs that were fixed are rather important bugs as they have a direct impact on the user experience. The first one was that the markers and compass were not staying at the same position when rotating. This was because the field of view was calculated for a camera-preview of aspect-ratio of 4:3. The other bug was that when changing the device from portrait mode to landscape left/right mode, there seemed to be an offset in the compass. This was because the coordinate system was not remapped correctly depending on the orientation of the device.
+
 ## Gabriel Bastien 
 
 ## Monea Giovanni
