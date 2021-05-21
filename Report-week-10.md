@@ -9,6 +9,8 @@ After that, I had two tasks to fix two bugs. The first one was that the chosen l
 
 The two new bugs that were fixed are rather important bugs as they have a direct impact on the user experience. The first one was that the markers and compass were not staying at the same position when rotating. This was because the field of view was calculated for a camera-preview of aspect-ratio of 4:3. The other bug was that when changing the device from portrait mode to landscape left/right mode, there seemed to be an offset in the compass. This was because the coordinate system was not remapped correctly depending on the orientation of the device.
 
+I finished all my tasks and was pretty happy with my time estimates. However, my last PR was uploaded really late. This is something that should not happen especially now where the pressure rises because the end is coming.
+
 ## Gabriel Bastien 
 
 ## Monea Giovanni
