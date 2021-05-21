@@ -13,6 +13,14 @@ I finished all my tasks and was pretty happy with my time estimates. However, my
 
 ## Gabriel Bastien 
 
+I had two tasks to accomplish this week, both related to the stress user story implementation. 
+As Giovanni started the implementation of the challenges last week, I needed to improve and modify some of the classes he has done. I changed the points challenges to max points reached challenges. The previous version of the challenge needed to set a goal for the user to take the reward. I added creation/start/finish dates for the challenges and removed the goal. I also added a status attribute to see if the challenge is pending/ongoing/ended. 
+The starting of the challenge has also be changed. When a user A creates a challenge, it is put in pending and as soon as a second user joins the challenge, it is passed in oingoing status. A handler has been created to handle the end of the challenges. When the user logs in the app, the handler scans all challenges and linke a timed callback function to each of them. When the challenge finishes, the callback gets called and the winner is retrieved among the enrolled users. A challenge is deleted from the database when every enrolled users have logged in to see if they won (since we don't have a server instance to handle the challenges, all clients must do their part). 
+
+At beginning I had trouble understanding the new database implementation, but in the end it is very conveniant to use.
+I respected the time of my two tasks this week. 
+ 
+
 ## Monea Giovanni
 This week I had two main tasks.
 
