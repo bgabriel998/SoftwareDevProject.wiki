@@ -24,6 +24,13 @@ Since this is the last week I would like to say thank you for a fun exciting cou
 
 ## Srinivasan Ravi
 
+This week I worked on fixing the bugs I found last week on the LineOfSight method:
+* I changed the way the line is drawn in the elevation map matrix. As I wasn't able to find anything online, I had to built it manually and that took way more time than expected, but now it's working except for a small bug
+* The app now uses the settings to determine the range of the bounding box for all the features that require it (before, it was using fixed constants)
+* I solved a small bug that caused some points not to be filtered correctly.
+
+Despite splitting my tasks, I ended up working more than 16h, as fixing some bugs showed some other bugs I didn't know about. The bugs remaining seem to be minor bugs that should be easy to solve.
+
 ## Group
 We managed again to finish and merge all tasks. We also added some last features. We are feeling the pressure of not having enough time to make the app work and look exactly how we want it to.
 
