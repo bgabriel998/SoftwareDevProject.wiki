@@ -25,3 +25,8 @@ Since this is the last week I would like to say thank you for a fun exciting cou
 ## Srinivasan Ravi
 
 ## Group
+We managed again to finish and merge all tasks. We also added some last features. We are feeling the pressure of not having enough time to make the app work and look exactly how we want it to.
+
+We must make the best out of it and now focus on the last details and bugs that exists in our app. We also want to participate in the battle of the app so we need to create the video which we haven't started yet until next week which will be also time-consuming. 
+
+To have a sixth group member would probably have been helping us to have more tie especially now at the end, where we want to release the best product possible and at the same time be competitive for the battle of the app.
