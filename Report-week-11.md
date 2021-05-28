@@ -14,6 +14,18 @@ I managed to finish all my tasks. Since the first tasks took me less time, I cou
 
 ## Monea Giovanni
 
+This week I've been working on merging the new UI with the profile/social backend. 
+
+In particular, I worked on the new profile activity, which now is working also for non authenticated users.
+In addition, I completed the social activity by implementing the list of friends, in a similar way to the global rankings.
+I've also connected the social activity with the profile activity, meaning that by pressing on a social item you can see a user's profile.
+
+Finally, I've been working on the DB offline mode and, in general, on improving the app behaviour when you want to interact with the DB with no connection (because the app was crashing in such situations). 
+
+I've spent a little more time than expected, as always, mainly because I underestimated the time to handle the problem of the offline mode for DB interaction.
+
+However, I completed all my tasks, also because there is no much time left to complete the app. 
+
 ## Olsson Alexander
 This week I mostly finalized what I have been working on in bits these last couple of weeks. I actually added the new Ui we have created to the app so that it would be the main Ui. I also implemented so that a collected peak actually displays the correct country the mountain belongs to. 
 
