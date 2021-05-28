@@ -2,6 +2,13 @@
 
 
 ## Gangloff Maximilian (Scrum master)
+This week, I had 3 tasks. To save and retrieve the dates of the discovered mountains to/from the database, Add swipe gestures to navigate through the new UI and to update in general the UI.
+
+The first task was quicker than expected. I did network a lot with the database before so I was not sure of the time it would take. The retrieving of the POIPoints was wrong on the first implementation but that was fixed quickly. 
+The adding of the swipe gestures seemed also pretty straightforward at first but took longer than expected. The swipe gestures are not working on the SettingsActivity and are interfering with the touch listener on the MapActivity. Also, the swipe gestures are not as reactive as we would like. Basically, the swipe gestures simply open a new activity like on a button click. This can be changed by removing the activities and replacing them with a ViewPager with fragments. To do this late in the project is quite risky but I think it would be worth it.
+The last task also took longer than expected. To find the correct x and y position of the text to be drawn on the canvas took longer than expected.
+
+I managed to finish all my tasks. Since the first tasks took me less time, I could focus more on the two other tasks.
 
 ## Gabriel Bastien  
 
