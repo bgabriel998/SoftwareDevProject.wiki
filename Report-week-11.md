@@ -11,6 +11,12 @@ The last task also took longer than expected. To find the correct x and y positi
 I managed to finish all my tasks. Since the first tasks took me less time, I could focus more on the two other tasks.
 
 ## Gabriel Bastien  
+This week I took two UI implementation tasks related to what I did last week: the challenges. I first implemented the challenges in the ProfileActivity by adding another ListViewAdapter. The currently logged user can see the challenges he is enrolled in by pressing the "challenge button" on the activity. 
+A compact challenge item is displayed, with the photo of the founder, the remaining times, the points achieved. By Clicking on the item, the view gets bigger ad the podium of the challenge (3 users with most points gained). If a challenge is in pending state, a grayed out challenge item is created and it is displayed that the challenge is waiting for users to start. 
+In my second task I implemented the same challenge list view in the social part of the app (i.e. for other users). That way the authenticated user can see other users challenges. I also added a join button when a challenge item is joinable (if the user is a friend of the logged user, if the user is not already enrolled in that challenge, if the challenge is not finished). 
+
+It took a bit more time than expected on the first task but manage to reduce the time I took for the second one (since I reused a lot of methods in the second task). 
+In the coming week I'll work on bug fixes 
 
 ## Monea Giovanni
 
